@@ -1,0 +1,38 @@
+name: DualCam
+options:
+  bundleIdPrefix: com.local.dualcam
+  deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "16.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    TARGETED_DEVICE_FAMILY: "1"
+    SUPPORTS_MACCATALYST: false
+    IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+targets:
+  DualCam:
+    type: application
+    platform: iOS
+    sources:
+      - path: DualCam
+    info:
+      path: DualCam/Info.plist
+      properties:
+        CFBundleDisplayName: DualCam
+        CFBundleShortVersionString: "1.0.0"
+        CFBundleVersion: "1"
+        UILaunchScreen:
+          UIColorName: ""
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        NSCameraUsageDescription: "DualCam cần quyền truy cập Camera để chụp ảnh bằng cả camera trước và sau cùng lúc."
+        NSPhotoLibraryAddUsageDescription: "DualCam cần quyền lưu ảnh đã chụp vào Thư viện Ảnh của bạn."
+        NSPhotoLibraryUsageDescription: "DualCam cần quyền truy cập Thư viện Ảnh để hiển thị ảnh vừa chụp."
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.local.dualcam.app
+        INFOPLIST_FILE: DualCam/Info.plist
+        ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS: YES
